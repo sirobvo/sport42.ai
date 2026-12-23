@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sport42.ai/sitemap.xml
+Sitemap: https://sirobvo.github.io/sport42.ai/sitemap.xml
